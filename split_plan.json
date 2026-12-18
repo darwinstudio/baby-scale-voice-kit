@@ -1,0 +1,26 @@
+{
+  "source": "tmp7xfsh0ta.wav",
+  "note": "手工核定核心语音区间（秒，左闭右开）。第 3 项按需求将三个逗号子句合并为同一片段；句间浅呼吸/底噪不单独成片。片段起止 = 核心区间前扩 40 ms、后扩 50 ms。",
+  "core_segments": [
+    {"label": "请先选择婴儿的性别", "core_start_s": 0.044, "core_end_s": 1.913},
+    {"label": "请选择婴儿的月龄", "core_start_s": 2.161, "core_end_s": 3.920},
+    {"label": "开始测量，请让婴儿平躺于秤盘，头部贴紧挡板", "core_start_s": 4.120, "core_end_s": 9.654},
+    {"label": "测量完成", "core_start_s": 10.130, "core_end_s": 11.154},
+    {"label": "婴儿的身高", "core_start_s": 11.470, "core_end_s": 12.548},
+    {"label": "婴儿的体重", "core_start_s": 12.804, "core_end_s": 13.851},
+    {"label": "零", "core_start_s": 14.431, "core_end_s": 14.811},
+    {"label": "一", "core_start_s": 15.230, "core_end_s": 15.531},
+    {"label": "二", "core_start_s": 15.968, "core_end_s": 16.345},
+    {"label": "三", "core_start_s": 16.682, "core_end_s": 17.142},
+    {"label": "四", "core_start_s": 17.492, "core_end_s": 17.898},
+    {"label": "五", "core_start_s": 18.353, "core_end_s": 18.688},
+    {"label": "六", "core_start_s": 19.140, "core_end_s": 19.533},
+    {"label": "七", "core_start_s": 19.947, "core_end_s": 20.342},
+    {"label": "八", "core_start_s": 20.804, "core_end_s": 21.150},
+    {"label": "九", "core_start_s": 21.564, "core_end_s": 21.999},
+    {"label": "十", "core_start_s": 22.390, "core_end_s": 22.862},
+    {"label": "点", "core_start_s": 23.210, "core_end_s": 23.635},
+    {"label": "厘米", "core_start_s": 23.974, "core_end_s": 24.582},
+    {"label": "千克", "core_start_s": 24.926, "core_end_s": 25.599}
+  ]
+}

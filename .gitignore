@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# WorkBuddy / 本地助手工作区状态（不属于项目交付物）
+.workbuddy/
+
+# 日志与临时文件
+*.log
+*.tmp
+tmp/
+
+# 操作系统 / 编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
